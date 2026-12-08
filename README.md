@@ -21,7 +21,7 @@
 - 🧱 Into clean architecture, scalable web apps and cross-platform mobile
 
 <!-- PROFILE_STATS:START -->
-📦 **8** public repos &nbsp;·&nbsp; 📅 on GitHub since **Jun 2022** &nbsp;·&nbsp; 🕒 last push **Dec 7, 2026**
+📦 **8** public repos &nbsp;·&nbsp; 📅 on GitHub since **Jun 2022** &nbsp;·&nbsp; 🕒 last push **Dec 8, 2026**
 <!-- PROFILE_STATS:END -->
 
 ### 🛠️ Tech Stack
@@ -35,7 +35,7 @@
 <!-- RECENT_REPOS:START -->
 | Project | Language | Last update |
 |---|---|---|
-| [creator-pro](https://github.com/JayathuShehan/creator-pro) — Content creator skill pack for Claude Code: a router plus 9 skills for strategy, ideas, hooks, scripts, leads, analytics, video production, distribution and websites. | — | Dec 6, 2026 |
+| [creator-pro](https://github.com/JayathuShehan/creator-pro) — Content creator skill pack for Claude Code: a router plus 9 skills for strategy, ideas, hooks, scripts, leads, analytics, video production, distribution and websites. | Python | Dec 8, 2026 |
 | [haptivision_app](https://github.com/JayathuShehan/haptivision_app) | Dart | Dec 4, 2026 |
 | [youtube-downloader](https://github.com/JayathuShehan/youtube-downloader) — Fast multi-connection YouTube downloader for Windows, with pause/resume, CLI (ytd -url) and a local web UI (ytd -ui) | Python | Nov 30, 2026 |
 | [Jayathu](https://github.com/JayathuShehan/Jayathu) | TypeScript | Sep 25, 2026 |
