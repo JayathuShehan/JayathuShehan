@@ -21,7 +21,7 @@
 - 🧱 Into clean architecture, scalable web apps and cross-platform mobile
 
 <!-- PROFILE_STATS:START -->
-📦 **8** public repos &nbsp;·&nbsp; 📅 on GitHub since **Jun 2022** &nbsp;·&nbsp; 🕒 last push **Jan 1, 2027**
+📦 **8** public repos &nbsp;·&nbsp; 📅 on GitHub since **Jun 2022** &nbsp;·&nbsp; 🕒 last push **Jan 2, 2027**
 <!-- PROFILE_STATS:END -->
 
 ### 🛠️ Tech Stack
